@@ -1,0 +1,3 @@
+[submodule "auto_crud"]
+	path = auto_crud
+	url = https://github.com/Jacobd1615/Banking-Enterprise-Database.git
